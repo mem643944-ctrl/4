@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>discord.gg/uaee</title>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Courier New', Courier, monospace;
+    color: red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    text-align: center;
+}
+.image-container img {
+    width: 350px;
+    border: 2px solid red;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0, 0, 255, 0.7);
+}
+.info {
+    margin-top: 20px;
+    font-size: 1.3em;
+    text-shadow: 0px 0px 10px red;
+    letter-spacing: 3px;
+    white-space: pre-wrap;
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+    border-radius: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="image-container">
+    <!-- صورتك مركّبة هنا -->
+    <img src="https://media.discordapp.net/attachments/1221278580403605555/1453764370134859899/6eb683eaefa57bf2.webp">
+</div>
+
+<!-- تشغيل الصوت من ملفك المرفوع -->
+<audio autoplay loop>
+    <source src="/mnt/data/b1c3f561-3d04-4c86-947c-c9f7a111bafb.mp3" type="audio/mpeg">
+</audio>
+
+<div class="info" id="ip-info">Loading IP data...</div>
+
+<div class="text">RRM A</div>
+
+<script>
+fetch('https://ipinfo.io/json')
+.then(res => res.json())
+.then(data => {
+    const div = document.getElementById('ip-info');
+    div.textContent = JSON.stringify(data, null, 2);
+});
+</script>
+
+</body>
+</html>
